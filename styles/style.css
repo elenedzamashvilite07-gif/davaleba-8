@@ -1,1 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
 
+}
+
+.logo {
+    margin-top: 24px;
+    margin-left: 99px;
+}
+
+.header {
+    width: 1440px;
+    height: 84px;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    display: flex;
+    z-index: 1000;
+}
+
+.nav {
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 400;
+    color: #636060;
+}
+
+.navigations {
+    display: flex;
+    gap: 50px;
+    margin-left: 676px;
+    margin-top: 33px;
+}
+
+body {
+    background-color: 
+}
+
+
+.cont {
+    position: relative;
+}
+
+.cover {
+    width: 1440px;
+    height: 606px;
+    margin-top: 84px;
+}
+ 
+h1 {
+    color: white;
+    font-family: Roboto;
+    font-size: 79px;
+    font-weight: 700;
+    position: absolute;
+    top: 238px;
+    left: 408px;
+}
+h2 {
+    color: white;
+    font-family: Roboto;
+    font-size: 19px;
+    font-weight: 400;
+    position: absolute;
+    top: 360px;
+    left: 553px;
+}
+
+h3 {
+    color: #636060;
+    size: 17px;
+    font-family: Roboto;
+    font-weight: 400;
+    margin-top: 84px;
+    margin-left: 100px;
+}
+
+h4 {
+    color: #010101;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: Roboto;
+    margin-top: 9px;
+    margin-left: 100px;
+}
+
+h5 {
+    color: #636060;
+    size: 20px;
+    font-weight: 400;
+    font-family: Roboto;
+    margin-left: 100px;
+    margin-top: 37px;
+    width: 235px;
+    height: 115px;
+}
+
+.main {
+    display: flex;
+}
+
+.main img {
+    width: 286px;
+    height: 195px; 
+}
+
+
+
+.right {
+    margin-top: 84px;
+    margin-left: 83px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 33px;
+}
+
+.text {
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    color: #636060;
+}
+
+h6 {
+    color: #343232;
+    font-family: Roboto;
+    font-size: 19px;
+    font-weight: 400;
+    margin-top: 23px;
+    margin-bottom: 9px;
+}
